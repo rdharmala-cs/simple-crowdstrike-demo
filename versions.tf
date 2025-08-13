@@ -1,0 +1,14 @@
+terraform {
+  required_version = ">= 1.0"
+  
+  required_providers {
+    google = {
+      source  = "hashicorp/google"
+      version = ">= 4.84"
+    }
+    crowdstrike = {
+      source  = "crowdstrike/crowdstrike"
+      version = ">= 0.0.20" 
+    }
+  }
+}

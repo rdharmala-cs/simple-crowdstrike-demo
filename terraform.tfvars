@@ -1,0 +1,8 @@
+project_id                        = "ramatestproject1"
+region                           = "us-central1"
+#crowdstrike_client_id_secret     = "0e1212a85d7b404c81e539a3c583733b"
+#crowdstrike_client_secret_secret = "Pg3WhQ7SXrZqxyKGLiE5vfRDYJcu1p6sa82904tA"
+crowdstrike_client_id_secret     = "crowdstrike-client-id"
+crowdstrike_client_secret_secret = "crowdstrike-client-secret"
+crowdstrike_cloud                = "us-1"
+environment                      = "demo"
